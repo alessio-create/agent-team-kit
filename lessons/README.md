@@ -17,7 +17,7 @@ flowchart LR
 2. **Verdicts are the strongest signal.** When a human approves or rejects work at a gate, the orchestrating skill writes a `VERDICT` line with their exact words into the file of the agent whose work was judged.
 3. **Clean runs are recorded too.** `- YYYY-MM-DD · ok · <job> ran clean`. The coach counts these as clean runs and never changes an agent because of them.
 4. **The coach turns lines into instructions.** When an agent has 3 or more new rule lines, or one new VERDICT, the coach writes ONE change to that agent's file: the rule that would have prevented most of the lines, as a before and after diff, citing the lines by date. Changes to facts and contradictions with a verdict are applied; everything else waits in `_proposals.md` for the human.
-5. **Files shrink as well as grow.** A line promoted into an agent file is deleted from the lessons file. Each lessons file stays under 40 lines. An agent file over 140 lines gets a cut, not an addition.
+5. **Files shrink as well as grow.** A line promoted into an agent file is deleted from the lessons file. Each lessons file stays under 40 lines. An agent file over 160 lines gets a cut, not an addition.
 
 ## Why no scores
 A model grading its own team's output rewards longer, more confident text. The judges here are real mistakes and the human's own words.

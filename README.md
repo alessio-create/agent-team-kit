@@ -153,6 +153,22 @@ runs/<brand>-<date>/
 
 The lessons files and the coach are explained in [lessons/README.md](lessons/README.md). For session memory that writes itself, shared rules, and skills that improve from real use, see [claude-code-os](https://github.com/alessio-create/claude-code-os). The two kits use the same lessons format and paths.
 
+## Prior art and thanks
+
+Every agent here was studied against the best open agents and skills published for the same job, then rewritten in this kit's own words. No text was copied; these projects shaped the ideas, and they are worth reading on their own:
+
+- [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT): copywriting, email, CRO, ads, SEO and measurement skills. The single biggest influence.
+- [anthropics/skills](https://github.com/anthropics/skills) and [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) (Apache-2.0): frontend design, skill writing, email sequences, competitive briefs, campaign plans.
+- [obra/superpowers](https://github.com/obra/superpowers) (MIT): how to write skills and run subagents with clear status reports.
+- [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) (MIT): local SEO, keyword clustering, AI search.
+- [retieedra-profound/skills-marketing-library](https://github.com/retieedra-profound/skills-marketing-library) (MIT): awareness-led copy and editing restraint.
+- [wshobson/agents](https://github.com/wshobson/agents) (MIT) and [elvisun/newsjack](https://github.com/elvisun/newsjack) (MIT): evidence handling and news triage.
+- [vercel-labs/web-interface-guidelines](https://github.com/vercel-labs/web-interface-guidelines) (MIT), [pbakaus/impeccable](https://github.com/pbakaus/impeccable) (Apache-2.0), [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills) (MIT) and [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) (MIT): measurable interface quality, critique and accessibility.
+- [cliffyan28/fact-checker](https://github.com/cliffyan28/fact-checker) (MIT): claim decomposition and verdicts.
+- [thatrebeccarae/claude-marketing](https://github.com/thatrebeccarae/claude-marketing) (MIT) and [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) (MIT): content workflows and orchestration patterns.
+- [humanlayer/12-factor-agents](https://github.com/humanlayer/12-factor-agents): principles for reliable agents.
+- Standards and methods: [WCAG 2.2](https://www.w3.org/TR/WCAG22/) (W3C), the [SIFT method](https://hapgood.us/2019/06/19/sift-the-four-moves/) (Mike Caulfield), Google's Search Central and Ads documentation, and Anthropic's "Building effective agents".
+
 ## License
 
 MIT. Built by [Alessio D'Aleo](https://github.com/alessio-create) with Claude Code.
