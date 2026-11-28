@@ -1,3 +1,5 @@
+<img src="docs/media/banner.svg" width="100%" alt="Agent Team Kit: Claude Code agents that run real marketing work. 17 agents in 2 packs, /deliver and /content-week, MIT.">
+
 # Agent Team Kit
 
 **Two teams of AI agents for Claude Code that do real marketing work, and stop for your approval before anything goes out.**
